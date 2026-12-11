@@ -1,0 +1,14 @@
+channel,first_box_discount_pct,customers,churned_within_2_months_pct
+Affiliate,30.0,1022,42.8
+Affiliate,50.0,4184,45.2
+Influencer,0.0,387,40.1
+Influencer,30.0,2664,49.6
+Influencer,50.0,796,55.0
+Organic Search,0.0,3711,23.3
+Organic Search,30.0,1558,26.9
+Paid Search,0.0,4660,28.2
+Paid Search,30.0,4788,35.3
+Paid Social,0.0,923,36.1
+Paid Social,30.0,6243,45.6
+Paid Social,50.0,1855,49.1
+Referral,0.0,2223,19.4

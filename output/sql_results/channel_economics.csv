@@ -1,0 +1,7 @@
+channel,customers,total_spend,cac,gross_margin_12m_per_customer,retained_month_12_pct,ltv12_to_cac
+Referral,2593,103720.0,40.0,511.7,61.7,12.79
+Organic Search,5785,433411.0,74.9,455.2,51.7,6.08
+Paid Search,10460,1181590.0,113.0,379.2,40.3,3.36
+Affiliate,5729,569005.0,99.3,292.6,29.8,2.95
+Paid Social,9896,1449333.0,146.5,284.2,27.2,1.94
+Influencer,4140,723397.0,174.7,256.8,22.9,1.47
