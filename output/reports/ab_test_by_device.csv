@@ -1,0 +1,4 @@
+device,n,control_pct,treatment_pct,lift_pts,p_value,p_value_holm
+Android,976,80.0,83.114,3.114,0.2117,0.2117
+Web,581,74.3243,84.5614,10.2371,0.0023,0.0069
+iOS,1423,82.296,85.7143,3.4183,0.0788,0.1577

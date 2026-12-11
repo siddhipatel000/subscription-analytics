@@ -1,0 +1,9 @@
+driver,importance_auc_drop,what_we_see
+App sessions (3-month avg),0.0874,churn 4% in the top quarter (>= 12) vs 21% in the bottom quarter (<= 4)
+Acquisition channel,0.0244,"highest: Paid Social (17%), lowest: Referral (7%)"
+Plan,0.023,"highest: Monthly (14%), lowest: Annual (7%)"
+App sessions last month,0.014,churn 5% in the top quarter (>= 12) vs 19% in the bottom quarter (<= 4)
+Lifetime revenue,0.0071,"churn 9% in the top quarter (>= 2,386) vs 18% in the bottom quarter (<= 550)"
+Age band,0.0044,"highest: 18-24 (14%), lowest: 55+ (11%)"
+Late deliveries (3 months),0.0041,churn 14% in the top quarter (>= 1) vs 11% in the bottom quarter (<= 0)
+First-box discount,0.0037,churn 14% in the top quarter (>= 30) vs 10% in the bottom quarter (<= 0)

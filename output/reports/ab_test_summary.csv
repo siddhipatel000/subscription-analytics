@@ -1,0 +1,2 @@
+control_n,treatment_n,srm_p_value,decision,signups_per_year,value_per_extra_activation,extra_activated_customers_per_year,extra_12m_gross_margin_per_year
+1539,1441,0.073,"Ship the new onboarding: activation is significantly higher and no guardrail got worse. 60-day retention also improved (p < 0.05), but the lift is smaller than the test was sized to detect, so treat it as promising and confirm it over the next months.",21205,240.0,992,238000.0

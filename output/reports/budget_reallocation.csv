@@ -1,0 +1,5 @@
+channel,elasticity,elasticity_95ci,current_spend,recommended_spend,change_pct,current_signups,recommended_signups,marginal_cac_today,value_per_customer_12m
+Paid Search,0.62,0.52 to 0.73,57300.0,85600.0,50.0,488,627,190.0,379.0
+Paid Social,0.75,0.64 to 0.87,60700.0,55400.0,-9.0,420,392,192.0,284.0
+Affiliate,0.46,0.34 to 0.59,25900.0,19000.0,-27.0,250,216,228.0,293.0
+Influencer,0.84,0.69 to 1.00,33800.0,16900.0,-50.0,190,106,211.0,257.0

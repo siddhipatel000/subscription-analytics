@@ -1,0 +1,14 @@
+group,value,customers,actual_churn_pct,predicted_churn_pct,auc
+region,Midwest,2695,11.8,10.9,0.732
+region,Northeast,3028,10.8,10.9,0.721
+region,Southeast,2668,16.6,13.4,0.726
+region,Southwest,2186,10.1,11.1,0.728
+region,West,2714,10.2,10.9,0.755
+age_band,18-24,1716,14.0,12.6,0.752
+age_band,25-34,4453,12.2,11.4,0.718
+age_band,35-44,3560,11.8,11.2,0.733
+age_band,45-54,2191,10.7,11.3,0.743
+age_band,55+,1371,10.6,11.0,0.771
+plan,Annual,1846,6.5,7.2,0.752
+plan,Monthly,8405,13.8,13.1,0.729
+plan,Quarterly,3040,10.1,9.5,0.709

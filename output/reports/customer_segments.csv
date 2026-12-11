@@ -1,0 +1,7 @@
+segment,customers,avg_lifetime_revenue,avg_boxes_per_month,share_of_active_revenue_pct,action
+Loyal regulars,7665,2496.2,3.5,55.9,"Protect: early access to new recipes, referral rewards (they bring the best customers)."
+New (first 3 months),3539,291.0,2.6,21.3,"Onboard: recipe-picking reminders, first-month check-in, avoid a second deep discount."
+Skipping / fading,1331,2193.6,3.2,8.2,"Rescue: pause option instead of cancel, personalised menu, targeted credit (see churn model)."
+Steady,2096,912.3,3.2,14.6,Grow: add-ons and upgrade to quarterly plan for a lower price per box.
+Recently cancelled,4135,895.0,2.3,,Win back within 90 days: 'we miss you' offer on their favourite recipes.
+Lapsed,19837,523.9,2.1,,Low priority: include in seasonal campaigns only.

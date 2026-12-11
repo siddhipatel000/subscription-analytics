@@ -1,0 +1,3 @@
+model,auc,avg_precision,brier,top10_capture_pct,top10_lift
+Logistic regression,0.734,0.279,0.097,27.41,2.739
+Gradient boosting,0.736,0.278,0.096,27.851,2.783
