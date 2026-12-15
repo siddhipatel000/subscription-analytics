@@ -29,7 +29,7 @@ An end-to-end **marketing and customer analytics** project for a fictional meal-
 ![Churn model](output/charts/churn_model.png)
 ![A/B test](output/charts/ab_test.png)
 
-**Interactive dashboard:** download [`output/dashboard.html`](output/dashboard.html) and open it in a browser. It has 11 interactive charts with hover details, plus the budget plan, worklist and test results.
+**Interactive dashboard:** [open the live dashboard](https://siddhipatel000.github.io/subscription-analytics/output/dashboard.html), or download [`output/dashboard.html`](output/dashboard.html) and open it in a browser. It has 11 interactive charts with hover details, plus the budget plan, worklist and test results.
 
 ## Methods
 
